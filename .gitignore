@@ -3,3 +3,4 @@ dist/
 .env*
 .DS_Store
 README.md
+src/config.js

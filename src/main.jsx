@@ -9,6 +9,7 @@ const links = {
   about: "About Dee",
   gallery: "Gallery",
   faq: "FAQ",
+  contract: "Contract",
   contact: "Contact",
 };
 const services = [
@@ -103,7 +104,7 @@ function Header() {
           id="nav"
           className={
             (open ? "flex" : "hidden") +
-            " absolute inset-x-0 top-full flex-col items-center gap-5 bg-white p-6 shadow-lg text-base font-extrabold lg:static lg:flex lg:flex-row lg:shadow-none lg:gap-7 lg:p-0"
+            " absolute inset-x-0 top-full flex-col items-center gap-5 bg-white p-6 shadow-lg text-base font-extrabold lg:static lg:flex lg:flex-row lg:shadow-none lg:gap-4 lg:p-0"
           }
         >
           {Object.entries(links).map(([id, text]) => (
@@ -375,6 +376,21 @@ function App() {
               {answer}
             </Row>
           ))}
+        </section>
+        <section id="contract" className="wrap mb-16 rounded-3xl bg-ink p-7 md:p-12 grid lg:grid-cols-[1fr_auto] items-center gap-7">
+          <div>
+            <h2 className="text-white mb-4">Pet sitting service contract</h2>
+            <p className="text-white max-w-2xl">
+              We’re excited to care for your pet! <br />
+              <br />
+              Please complete our online Pet Sitting Service Contract to help us get started. This agreement allows us to provide the best care while keeping everyone informed and protected.
+            </p>
+          </div>
+          <div className="justify-self-start">
+            <a className="cta bg-white text-ink hover:bg-mist" href={forms.contract || contact.tel}>
+              {forms.contract ? "Open Client Contract" : "Complete Online Contract"}
+            </a>
+          </div>
         </section>
         <Contact />
       </main>
