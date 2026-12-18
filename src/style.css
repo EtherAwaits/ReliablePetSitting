@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@font-face {
+  font-family: Nunito;
+  src: url("/nunito.ttf");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+@theme {
+  --font-sans: Nunito, Arial, sans-serif;
+  --color-ink: #102f51;
+  --color-ocean: #175cc3;
+  --color-mist: #e6f5ff;
+}
+@layer base {
+  body {
+    @apply text-ink text-lg leading-relaxed;
+  }
+  button,
+  summary {
+    cursor: pointer;
+  }
+  a,
+  button,
+  summary {
+    @apply focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-ocean;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-black tracking-tight leading-[1.08];
+  }
+  h2 {
+    @apply text-4xl md:text-5xl mb-7;
+  }
+  p {
+    @apply text-slate-700;
+  }
+  section {
+    scroll-margin-top: 20px;
+  }
+}
+@layer components {
+  .wrap {
+    @apply w-[89%] max-w-[1160px] mx-auto;
+  }
+  .cta {
+    @apply inline-flex items-center justify-center text-center text-base px-6 py-3.5 rounded-full bg-ocean text-white font-extrabold hover:bg-blue-800 transition-colors;
+  }
+  .portrait {
+    border-radius: 48% 52% 44% 56%/57% 43% 57% 43%;
+    box-shadow: 10px 13px #b8e3fa;
+  }
+  .link {
+    @apply font-extrabold text-ocean hover:underline underline-offset-4;
+  }
+}
