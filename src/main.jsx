@@ -118,9 +118,6 @@ function Header() {
             </a>
           ))}
         </nav>
-        <a className="cta max-sm:text-sm max-sm:px-3" href="#contact">
-          Book a Meet &amp; Greet
-        </a>
         <button
           className="text-2xl lg:hidden"
           aria-controls="nav"
